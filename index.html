@@ -184,7 +184,7 @@
                 <div class="glass-dark rounded-3xl p-8 border border-white/10 reveal">
                     <div class="text-gold text-4xl font-semibold mb-4">01</div>
                     <h3 class="text-xl font-semibold mb-2">Strategy Call</h3>
-                    <p class="text-white/60 text-sm">Free 20-minute call. Your goals, your customers, what "winning" looks like.</p>
+                    <p class="text-white/60 text-sm">Free 30-minute call. Your goals, your customers, what "winning" looks like.</p>
                 </div>
                 <div class="glass-dark rounded-3xl p-8 border border-white/10 reveal">
                     <div class="text-gold text-4xl font-semibold mb-4">02</div>
@@ -272,9 +272,9 @@
             <div class="grid md:grid-cols-12 gap-y-12 items-center">
                 <div class="md:col-span-5">
                     <div class="sticky top-24 reveal">
-                        <div class="text-[#D4AF37] text-xs tracking-[3px] font-semibold mb-3">REAL RESULTS</div>
-                        <h2 class="text-6xl font-semibold tracking-tight leading-none">Sites that<br>actually move<br>the needle.</h2>
-                        <p class="mt-6 text-lg text-white/70">Every project is built with one goal: more leads, more clients, more growth.</p>
+                        <div class="text-[#D4AF37] text-xs tracking-[3px] font-semibold mb-3">SELECTED WORK</div>
+                        <h2 class="text-6xl font-semibold tracking-tight leading-none">The standard,<br>on display.</h2>
+                        <p class="mt-6 text-lg text-white/70">Concept builds from the same playbook every client site gets &mdash; strategy, design preview, build, launch. No templates, no filler.</p>
                         <a href="#contact" class="mt-8 inline-flex items-center gap-x-3 text-[#D4AF37] font-semibold group">START YOUR PROJECT <i class="fas fa-arrow-right group-hover:translate-x-1 transition"></i></a>
                     </div>
                 </div>
@@ -296,7 +296,7 @@
                                 <span class="mt-4 inline-flex items-center gap-x-2 text-[#67e8f9] font-semibold text-sm">VIEW LIVE CONCEPT <i class="fas fa-arrow-right group-hover:translate-x-1 transition"></i></span>
                             </div>
                         </a>
-                        <a href="#contact" class="block relative rounded-3xl overflow-hidden border border-white/10 glass-dark reveal group">
+                        <a href="work/maison-lumiere/" class="block relative rounded-3xl overflow-hidden border border-white/10 glass-dark reveal group">
                             <div class="p-8 md:p-10 bg-gradient-to-br from-[#F2EFE9] to-[#e8e0d2]">
                                 <div class="text-xs tracking-[3px] text-[#a48e5e] font-semibold mb-3">CONCEPT CASE STUDY</div>
                                 <div class="text-3xl font-semibold tracking-tight text-[#1c1917]">Maison Lumière</div>
@@ -410,8 +410,15 @@
                             <li><i class="fas fa-check text-gold mr-2"></i>30% tax set-aside handled automatically</li>
                             <li><i class="fas fa-check text-gold mr-2"></i>Overdue invoices turn red — with scripts to chase them</li>
                         </ul>
-                        <a href="#" data-track="begin_checkout" class="glow-gold inline-flex bg-white text-black px-8 py-4 rounded-2xl font-bold hover:bg-[#D4AF37] transition">Get it — $24 <span class="ml-2 text-black/50 line-through font-medium">$39 value</span></a>
-                        <p class="mt-4 text-xs text-white/40">↑ </p>
+                        <form id="cashflow-waitlist" class="mt-2" novalidate>
+                            <div class="flex flex-col sm:flex-row gap-3">
+                                <input id="cf-email" name="email" type="email" required placeholder="you@company.com" aria-label="Email address" class="flex-1 bg-white/5 border border-white/15 rounded-2xl px-5 py-4 text-white placeholder-white/30 focus:outline-none focus:border-[#D4AF37] transition">
+                                <button type="submit" class="glow-gold bg-white text-black px-8 py-4 rounded-2xl font-bold hover:bg-[#D4AF37] transition whitespace-nowrap">Notify me — $24 at launch</button>
+                            </div>
+                            <p id="cashflow-waitlist-error" class="hidden text-red-400 text-sm mt-3"></p>
+                            <p class="mt-3 text-xs text-white/40">Launching soon at $24. Leave your email and you&rsquo;ll get it first &mdash; no spam.</p>
+                        </form>
+                        <p id="cashflow-waitlist-success" class="hidden mt-2 text-gold font-semibold">You&rsquo;re on the list &mdash; you&rsquo;ll get it first when it launches.</p>
                     </div>
                     <div>
                         <img src="https://raw.githubusercontent.com/jessegoetz55-design/jbizzwebdev/main/Assets/cashflow-os-cover.png" class="img-modern w-full" alt="Freelancer Cashflow OS spreadsheet product" onerror="this.style.display='none'">
@@ -465,12 +472,6 @@
         <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-6">
             <img src="https://raw.githubusercontent.com/jessegoetz55-design/jbizzwebdev/main/Assets/jbizz-logo-full-transparent.png" alt="J Bizz Web Developments — Designed to captivate. Coded to convert." class="h-20 w-auto">
             <p class="text-white/40 text-sm text-center">Designed to captivate. Coded to convert.</p>
-            <div class="flex gap-x-5 text-white/50">
-                <a href="#" aria-label="X / Twitter" class="hover:text-gold transition"><i class="fa-brands fa-x-twitter"></i></a>
-                <a href="#" aria-label="Instagram" class="hover:text-gold transition"><i class="fa-brands fa-instagram"></i></a>
-                <a href="#" aria-label="Facebook" class="hover:text-gold transition"><i class="fa-brands fa-facebook"></i></a>
-                <a href="#" aria-label="LinkedIn" class="hover:text-gold transition"><i class="fa-brands fa-linkedin"></i></a>
-            </div>
         </div>
         <p class="text-center text-white/30 text-xs mt-8">© 2026 J Bizz Web Developments · jbizzwebdev.com</p>
     </footer>

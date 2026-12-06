@@ -115,6 +115,42 @@
     });
   }
 
+  /* ---- 4b. Cashflow OS waitlist (Gumroad listing not live yet) ------------ */
+  function bindCashflowWaitlist() {
+    var form = document.getElementById("cashflow-waitlist");
+    if (!form) return;
+    var emailInput = form.querySelector('[name="email"]');
+    var err = document.getElementById("cashflow-waitlist-error");
+    var done = document.getElementById("cashflow-waitlist-success");
+    var btn = form.querySelector('button[type="submit"]');
+    form.addEventListener("submit", function (ev) {
+      ev.preventDefault();
+      var email = (emailInput.value || "").trim();
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        err.textContent = "Please enter a valid email address.";
+        err.classList.remove("hidden");
+        emailInput.focus();
+        return;
+      }
+      err.classList.add("hidden");
+      btn.disabled = true;
+      btn.textContent = "Adding you…";
+      postLead({ name: "", email: email, source: "cashflow_waitlist", page: location.href })
+        .then(function (ok) {
+          trackEvent("generate_lead", { source: "cashflow_waitlist", value: ok ? 1 : 0 });
+          if (ok) {
+            form.classList.add("hidden");
+            done.classList.remove("hidden");
+          } else {
+            err.textContent = "Something went wrong — please try again, or email jbizzweb@gmail.com.";
+            err.classList.remove("hidden");
+            btn.disabled = false;
+            btn.textContent = "Notify me — $24 at launch";
+          }
+        });
+    });
+  }
+
   /* ---- 5. Lazy-load the chatbot widget ------------------------------------- */
   var chatLoaded = false;
   function loadChatbot() {
@@ -137,6 +173,7 @@
     applyPrices();
     bindClickTracking();
     bindChecklistForm();
+    bindCashflowWaitlist();
     // Lazy-load chat: after the page is idle, so it never blocks rendering.
     if ("requestIdleCallback" in window) {
       requestIdleCallback(function () { setTimeout(loadChatbot, 1500); }, { timeout: 6000 });
