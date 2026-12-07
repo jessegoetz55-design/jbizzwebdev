@@ -103,12 +103,14 @@
                 <a href="lead-vault.html" class="hover:text-white transition">Lead Vault</a>
                 <a href="#faq" class="hover:text-white transition">FAQ</a>
             </div>
-            <a href="#contact" class="glow-gold bg-white hover:bg-[#D4AF37] text-black px-8 py-3.5 rounded-2xl text-sm font-bold transition">Start Your Project</a>
+            <a href="#contact" class="glow-gold bg-[#D4AF37] hover:bg-[#B8912F] text-[#102B49] px-8 py-3.5 rounded-2xl text-sm font-bold transition">Start Your Project</a>
         </div>
     </nav>
 
     <!-- Hero (UNCHANGED) -->
-    <section id="top" class="min-h-[100dvh] flex items-center pt-16 relative">
+    <section id="top" class="min-h-[100dvh] flex items-center pt-16 relative overflow-hidden">
+        <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top,#102B49_0%,#0B1D33_55%,#09090b_100%)]"></div>
+        <div class="absolute left-1/2 top-[26%] h-[420px] w-[720px] -translate-x-1/2 rounded-full bg-[#D4AF37]/15 blur-[120px] pointer-events-none"></div>
         <div class="absolute inset-0 bg-[radial-gradient(#27272a_0.8px,transparent_1px)] bg-[length:5px_5px]"></div>
         <div class="max-w-5xl mx-auto px-6 relative z-10 text-center">
             <div class="inline-flex items-center gap-x-2 px-5 py-2 rounded-full glass mb-8">
@@ -121,7 +123,7 @@
             </h1>
             <p class="max-w-lg mx-auto text-xl text-white/70 mb-10">Clean modern design.<br>AI-powered features that convert.</p>
             <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
-                <a href="#contact" class="glow-gold bg-white hover:bg-[#D4AF37] text-black px-10 py-5 rounded-2xl font-bold text-lg transition">Start Your Project</a>
+                <a href="#contact" class="glow-gold bg-[#D4AF37] hover:bg-[#B8912F] text-[#102B49] px-10 py-5 rounded-2xl font-bold text-lg transition">Start Your Project</a>
                 <a href="#work" class="glass px-10 py-5 rounded-2xl font-bold text-lg hover:bg-white/15 transition">See Our Work</a>
             </div>
             <!-- ADDED: trust strip -->
@@ -144,7 +146,7 @@
     </section>
 
     <!-- Glassmorphism Service Cards (UNCHANGED) -->
-    <section id="services" class="py-20 border-t border-white/10">
+    <section id="services" class="py-20 border-t border-[#D4AF37]/20 bg-[#0D2138]">
         <div class="max-w-6xl mx-auto px-6">
             <div class="text-center mb-14 reveal">
                 <div class="text-[#D4AF37] text-xs tracking-[3px] font-semibold mb-3">WHAT WE DELIVER</div>
@@ -206,7 +208,7 @@
     </section>
 
     <!-- ADDED: Pricing section (single source of truth = SITE_CONFIG.prices in assets/site-config.js) -->
-    <section id="pricing" class="py-20 border-t border-white/10">
+    <section id="pricing" class="py-20 border-t border-[#D4AF37]/20 bg-[#0D2138]">
         <div class="max-w-6xl mx-auto px-6">
             <div class="text-center mb-14 reveal">
                 <div class="text-[#D4AF37] text-xs tracking-[3px] font-semibold mb-3">PRICING</div>
@@ -244,7 +246,7 @@
                         <li><i class="fas fa-check text-gold mr-2"></i>Instant lead alerts to your inbox</li>
                         <li><i class="fas fa-check text-gold mr-2"></i>Conversion tracking installed</li>
                     </ul>
-                    <a href="#contact" class="glow-gold text-center bg-white text-black px-8 py-4 rounded-2xl font-bold hover:bg-[#D4AF37] transition">Start with a free call</a>
+                    <a href="#contact" class="glow-gold text-center bg-[#D4AF37] text-[#102B49] px-8 py-4 rounded-2xl font-bold hover:bg-[#B8912F] transition">Start with a free call</a>
                 </div>
                 <!-- Premium Build -->
                 <div class="modern-card glass-dark rounded-3xl p-8 border border-white/10 reveal flex flex-col">
@@ -320,7 +322,7 @@
     </section>
 
     <!-- About: who we are -->
-    <section id="about" class="py-20 border-t border-white/10">
+    <section id="about" class="py-20 border-t border-[#D4AF37]/20 bg-[#0D2138]">
         <div class="max-w-6xl mx-auto px-6">
             <div class="grid md:grid-cols-2 gap-10 items-center mb-12">
                 <div class="reveal">
@@ -377,7 +379,7 @@
                         </div>
                     </div>
                     <p id="checklist-error" class="hidden text-red-400 text-sm mb-4"></p>
-                    <button type="submit" class="glow-gold w-full bg-white text-black px-8 py-5 rounded-2xl font-bold text-lg hover:bg-[#D4AF37] transition">Send me the checklist</button>
+                    <button type="submit" class="glow-gold w-full bg-[#D4AF37] text-[#102B49] px-8 py-5 rounded-2xl font-bold text-lg hover:bg-[#B8912F] transition">Send me the checklist</button>
                     <p class="text-xs text-white/40 mt-4">No spam. Unsubscribe anytime.</p>
                 </form>
             </div>
@@ -385,7 +387,7 @@
                 <div class="w-16 h-16 mx-auto mb-5 rounded-full bg-[#D4AF37]/15 flex items-center justify-center"><i class="fas fa-check text-gold text-2xl"></i></div>
                 <h3 class="text-3xl font-semibold tracking-tight mb-3">You're in. Check your inbox.</h3>
                 <p data-delivery-note class="text-white/60 mb-8">Your 44-point checklist is on its way — the first email has your download link.</p>
-                <a data-checklist-link href="free-checklist.html" class="glow-gold inline-flex bg-white text-black px-10 py-4 rounded-2xl font-bold hover:bg-[#D4AF37] transition">Open the checklist now</a>
+                <a data-checklist-link href="free-checklist.html" class="glow-gold inline-flex bg-[#D4AF37] text-[#102B49] px-10 py-4 rounded-2xl font-bold hover:bg-[#B8912F] transition">Open the checklist now</a>
             </div>
         </div>
     </section>
@@ -413,7 +415,7 @@
                         <form id="cashflow-waitlist" class="mt-2" novalidate>
                             <div class="flex flex-col sm:flex-row gap-3">
                                 <input id="cf-email" name="email" type="email" required placeholder="you@company.com" aria-label="Email address" class="flex-1 bg-white/5 border border-white/15 rounded-2xl px-5 py-4 text-white placeholder-white/30 focus:outline-none focus:border-[#D4AF37] transition">
-                                <button type="submit" class="glow-gold bg-white text-black px-8 py-4 rounded-2xl font-bold hover:bg-[#D4AF37] transition whitespace-nowrap">Notify me — $24 at launch</button>
+                                <button type="submit" class="glow-gold bg-[#D4AF37] text-[#102B49] px-8 py-4 rounded-2xl font-bold hover:bg-[#B8912F] transition whitespace-nowrap">Notify me — $24 at launch</button>
                             </div>
                             <p id="cashflow-waitlist-error" class="hidden text-red-400 text-sm mt-3"></p>
                             <p class="mt-3 text-xs text-white/40">Launching soon at $24. Leave your email and you&rsquo;ll get it first &mdash; no spam.</p>
@@ -457,11 +459,11 @@
     </section>
 
     <!-- CTA (UNCHANGED + ADDED email fallback) -->
-    <section id="contact" class="py-24 border-t border-white/10">
+    <section id="contact" class="py-24 border-t border-[#D4AF37]/20 bg-[#0D2138]">
         <div class="max-w-2xl mx-auto px-6 text-center">
             <h2 class="text-6xl font-semibold tracking-tight mb-6">Ready to build<br>something that works?</h2>
             <p class="text-xl text-white/70 mb-10">Let's create a modern site that brings in the right clients.</p>
-            <a href="https://calendly.com/jbizzweb/30min" data-calendly data-track="book_call" data-location="contact" target="_blank" class="glow-gold inline-flex items-center justify-center bg-white text-black px-14 py-6 rounded-3xl font-bold text-xl hover:bg-[#D4AF37] transition">Book Free Strategy Call</a>
+            <a href="https://calendly.com/jbizzweb/30min" data-calendly data-track="book_call" data-location="contact" target="_blank" class="glow-gold inline-flex items-center justify-center bg-[#D4AF37] text-[#102B49] px-14 py-6 rounded-3xl font-bold text-xl hover:bg-[#B8912F] transition">Book Free Strategy Call</a>
             <p class="mt-6 text-white/50">Prefer email? <a href="/cdn-cgi/l/email-protection#721b1c141d3218101b08080517101617045c111d1f" class="text-gold underline-offset-4 hover:underline"><span class="__cf_email__" data-cfemail="cea7a0a8a18ea4aca7b4b4b9abacaaabb8e0ada1a3">[email&#160;protected]</span></a></p>
             <p class="mt-8 text-sm text-white/50">Florida-based • Working with clients nationwide</p>
         </div>
